@@ -52,7 +52,7 @@ for episode in tqdm(range(n_episodes)):
 # Parse command line arguments
 parser = argparse.ArgumentParser()
 parser.add_argument('--plt', action='store_true', help='Show matplotlib visualizations')
-parser.add_argument('--print', action='store_true', help='Print values from update function')
+# parser.add_argument('--print', action='store_true', help='Print values from update function')
 args = parser.parse_args()
 
 
@@ -62,5 +62,5 @@ if args.plt:
     plot_training_results(env, agent)
     visualize_q_values(agent)
 
-if args.vis:
-    pass
+# if args.vis:
+#     pass
